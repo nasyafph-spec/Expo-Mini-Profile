@@ -1,0 +1,374 @@
+body {
+    display: grid;
+    grid-template-columns: 550px auto;
+    margin: 0;
+    font-size: 20px;
+}
+.pp {
+    position: absolute;
+    margin-left: 260px;
+    margin-top: 70px;
+    width: 400px;
+    height: 400px;
+    border: 8px solid white;
+    box-shadow: 0 0 0 8px #CC0000, 0 10px 30px rgba(0,0,0,0.5);
+    border-radius: 10px;
+    z-index: 10;
+}
+/* Background Kiri - Emas Terang Khas Sulawesi */
+.left-side {
+    background: linear-gradient(135deg, #7a1f0c 0%, #c2751b 60%, #e3b048 100%);
+    position: relative;
+    overflow: hidden;
+}    
+.left-side::after {
+    content: "";
+    position: absolute;
+    bottom: -80px;
+    right: -100px;
+    width: 650px;
+    height: 850px;
+    background-image: url("PHINISI-SILUET-KAMU-DISINI.svg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    opacity: 0.25;
+    pointer-events: none;
+    transform: rotate(-5deg);
+}
+.left-container {
+    margin-top: 600px;
+    margin-left: 100px;
+}
+.left-title-box {
+    background: linear-gradient(90deg, #8B0000 0%, #000000 100%);
+    color: #FFD700;
+    width: 220px;
+    padding-left: 20px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    font-size: 30px;
+    font-weight: bold;
+    border-left: 5px solid #FFD700;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
+    position: relative;
+    z-index: 10;
+}
+.left-value {
+    margin-top: 20px;
+    margin-left: 20px;
+    margin-bottom: 40px;
+}
+.left-list {
+    margin-bottom: 10px;
+}
+.link-list {
+    display: flex;
+    text-decoration: none;
+}
+.link-list:link {
+    color: black;
+}
+.link-list-visited {
+    color: black;
+}
+.left-list-dot {
+    height: 50px;
+    width: 10px;
+    background-color: black;
+}
+.left-list-icon {
+    width: 50px;
+    margin-bottom: -5px;
+}
+.left-list-text {
+    border-bottom-style: solid;
+    align-self: center;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-left: 20px;
+    padding-right: 20px;
+    margin-left: 10px;
+}
+.left-list-title {
+    font-size: 23px;
+    font-weight: bold;
+    border-bottom-style: solid;
+    border-color: white;
+}
+.left-list-time {
+    font-weight: bold;
+}
+.left-subject-title {
+    margin-top: 20px;
+    font-weight: bold;
+    font-size: 25px;
+}
+.left-subject-container {
+    width: 380px;
+    color: #000;
+    background-color: #f1f1f1;
+}
+.left-subject-value {
+    padding: 0.01em 16px;
+    text-align: center;
+    color: #fff;
+    background-color: #000;
+}
+/* Background Kanan - Merah Gelap Dramatis */
+.right-side {
+    background: linear-gradient(135deg, #7A1F1F, #4C0E0E);
+    color: #FFF8DC;
+    position: relative;
+    overflow: hidden;
+}
+.right-side::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: repeating-linear-gradient(
+        45deg,
+        rgba(255,255,255,0.04) 0px,
+        rgba(255,255,255,0.04) 10px,
+        transparent 10px,
+        transparent 20px
+    );
+    z-index: 0;
+}    
+.right-side::before {
+    content: "";
+    position: absolute;
+    top: 20px;
+    right: -40px;
+    width: 300px;
+    height: 400px;
+    background-image: url("ornamen-sulsel-siluet.svg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    opacity: 0.12;
+    pointer-events: none;
+}
+/* SILUET PERAHU PHINISI - RAKSASA */
+.right-side::after {
+    content: "";
+    position: fixed;
+    top: 50%;
+    right: -100px;
+    transform: translateY(-50%) rotate(-20deg);
+    width: 700px;
+    height: 600px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 400'%3E%3Cg fill='%23FFD700' opacity='0.15'%3E%3C!-- Badan Kapal --%3E%3Cpath d='M50,280 L450,280 L420,340 L80,340 Z'/%3E%3Cpath d='M70,340 L90,360 L410,360 L430,340 Z'/%3E%3C!-- Layar Utama --%3E%3Cpath d='M150,280 L150,80 L280,150 Z'/%3E%3Cpath d='M250,280 L250,50 L390,120 Z'/%3E%3Cpath d='M350,280 L350,100 L440,170 Z'/%3E%3C!-- Tiang --%3E%3Crect x='148' y='80' width='6' height='200'/%3E%3Crect x='248' y='50' width='6' height='230'/%3E%3Crect x='348' y='100' width='6' height='180'/%3E%3C!-- Ombak --%3E%3Cpath d='M20,360 Q50,350 80,360 T140,360 T200,360 T260,360 T320,360 T380,360 T440,360 T500,360' fill='none' stroke='%23FFD700' stroke-width='3' opacity='0.3'/%3E%3C/g%3E%3C/svg%3E");
+    background-size: contain;
+    background-repeat: no-repeat;
+    opacity: 0.9;
+    pointer-events: none;
+    z-index: 0;
+}
+.name-container {
+    margin-top: 150px;
+    text-align: -webkit-right;
+}
+.name-profile {
+    width: 700px;
+    background-color: yellow;
+    text-align: left;
+    font-size: 60px;
+    font-weight: bold;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.name-profile-text {
+    margin-left: 15px;
+    flex-grow: 0;
+    color: black;
+}
+.name-profile-divider-master {
+    flex-grow: 1;
+    margin-left: 15px;
+}
+.name-profile-divider {
+    height: 10px;
+    background-color: black;
+}
+.name-profile-divider-first {
+    margin-bottom: 10px;
+    height: 5px;
+    background-color: white;
+}
+.name-profile-divider-last {
+    margin-top: 10px;
+    height: 5px;
+    background-color: white;
+}
+.nick-profile {
+    text-align: left;
+    width: 700px;
+    font-size: 40px;
+    font-weight: bold;
+}
+.nick-profile-box {
+    border-left-style: solid;
+    border-bottom-style: solid;
+    border-right-style: solid;
+    border-color: white;
+    width: 400px;
+    text-align: center;
+}
+.desc-first {
+    margin-top: 50px;
+    text-align: left;
+    width: 700px;
+}
+.desc-first-text {
+    width: 600px;
+    text-align: justify;
+}
+.desc-last {
+    margin-top: 20px;
+    text-align: left;
+    width: 700px;
+}
+.desc-last-text {
+    width: 600px;
+    text-align: justify;
+}
+.right-container {
+    margin-top: 105px;
+}
+.right-title-box {
+    background-color: white;
+    color: black;
+    width: 400px;
+    padding-left: 50px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    font-size: 30px;
+    font-weight: bold;
+}
+.right-value {
+    margin-left: 50px;
+}
+.right-title {
+    font-size: 23px;
+    font-weight: bold;
+    margin-top: 25px;
+    color: yellow;
+}
+.right-time {
+    margin-top: 15px;
+    width: 150px;
+    border-bottom-style: solid;
+    border-color: yellow;
+    font-weight: bold;
+}
+.right-value-text {
+    margin-top: 10px;
+    text-align: justify;
+    margin-right: 30px;
+}
+.right-value-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-top: 25px;
+    font-size: 23px;
+    font-weight: bold;
+    color: yellow;
+}
+.right-value-item {
+    width: 300px;
+    margin: 10px auto;
+    text-align: center;
+}
+.sosmed-container {
+    margin-top: 25px;
+    text-align: -webkit-right;
+}
+.sosmed-content {
+    background-color: yellow;
+    text-align: left;
+    font-size: 25px;
+    font-weight: bold;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.sosmed {
+    margin-left: 15px;
+    flex-grow: 0;
+    color: black;
+    display: flex;
+}
+.sosmed-text {
+    letter-spacing: 3px;
+    align-self: center;
+    margin-right: 15px;
+}
+.sosmed-divider-master {
+    flex-grow: 1;
+    margin-left: 15px;
+}
+.sosmed-divider {
+    height: 8px;
+    background-color: black;
+}
+.sosmed-divider-first {
+    margin-bottom: 10px;
+    height: 3px;
+    background-color: white;
+}
+.sosmed-divider-last {
+    margin-top: 10px;
+    height: 3px;
+    background-color: white;
+}
+/* Ornamen Perahu Phinisi - Multiple Position */
+.left-side::after {
+    content: "";
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 450px;
+    height: 350px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Cg fill='%238B0000' opacity='0.2'%3E%3Cpath d='M50,200 L350,200 L320,250 L80,250 Z'/%3E%3Cpath d='M120,200 L120,80 L180,120 Z'/%3E%3Cpath d='M200,200 L200,60 L270,100 Z'/%3E%3Cpath d='M280,200 L280,90 L330,130 Z'/%3E%3Crect x='118' y='80' width='4' height='120' /%3E%3Crect x='198' y='60' width='4' height='140' /%3E%3Crect x='278' y='90' width='4' height='110' /%3E%3C/g%3E%3C/svg%3E");
+    background-size: contain;
+    background-repeat: no-repeat;
+    opacity: 1;
+    pointer-events: none;
+    z-index: 1;
+}
+/* Ornamen Kanan - Motif Bunga Sulsel */
+.name-container::before {
+    content: "🌺";
+    position: absolute;
+    top: -50px;
+    right: -100px;
+    font-size: 300px;
+    opacity: 0.1;
+    transform: rotate(25deg);
+    pointer-events: none;
+}
+/* Ornamen Bawah Kanan */
+.right-container::after {
+    content: "⛵";
+    position: absolute;
+    bottom: -150px;
+    right: -50px;
+    font-size: 500px;
+    opacity: 0.06;
+    transform: rotate(-20deg);
+    pointer-events: none;
+    color: #FFD700;
+}
+/* Animasi ikon kontak */
+.icon-contact:hover {
+    animation: wiggle 0.4s ease-in-out infinite;
+}
+@keyframes wiggle {
+    0% { transform: rotate(0deg); }
+    25% { transform: rotate(5deg); }
+    50% { transform: rotate(0deg); }
+    75% { transform: rotate(-5deg); }
+    100% { transform: rotate(0deg); }
+}
